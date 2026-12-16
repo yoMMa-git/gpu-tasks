@@ -1,0 +1,345 @@
+Internal ctest changing into directory: /content/lab3-itrd2_7b/src/NVIDIA/build
+UpdateCTestConfiguration  from :/content/lab3-itrd2_7b/src/NVIDIA/build/DartConfiguration.tcl
+Parse Config file:/content/lab3-itrd2_7b/src/NVIDIA/build/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/content/lab3-itrd2_7b/src/NVIDIA/build/DartConfiguration.tcl
+Parse Config file:/content/lab3-itrd2_7b/src/NVIDIA/build/DartConfiguration.tcl
+Test project /content/lab3-itrd2_7b/src/NVIDIA/build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: CPU_SELF_CHECK
+
+1: Test command: /content/lab3-itrd2_7b/src/NVIDIA/build/cpu_selfcheck
+1: Working Directory: /content/lab3-itrd2_7b/src/NVIDIA/build
+1: Environment variables: 
+1:  OPENBLAS_NUM_THREADS=1
+1:  OMP_NUM_THREADS=1
+1:  MKL_NUM_THREADS=1
+1: Test timeout computed to be: 1500
+1: CPU reference checks passed: 321 GEMM cases + comparator/argument checks.
+1/5 Test #1: CPU_SELF_CHECK ...................   Passed    0.03 sec
+test 2
+    Start 2: Reference
+
+2: Test command: /content/lab3-itrd2_7b/src/NVIDIA/build/gtest/test_matmul "--gtest_filter=*Reference*"
+2: Working Directory: /content/lab3-itrd2_7b/src/NVIDIA/build/gtest
+2: Environment variables: 
+2:  OPENBLAS_NUM_THREADS=1
+2:  OMP_NUM_THREADS=1
+2:  MKL_NUM_THREADS=1
+2: Test timeout computed to be: 180
+2: Running main() from ./googletest/src/gtest_main.cc
+2: Note: Google Test filter = *Reference*
+2: [==========] Running 28 tests from 1 test suite.
+2: [----------] Global test environment set-up.
+2: [----------] 28 tests from GEMMTestSet/GEMMTestFloat
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/0
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/0 (280 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/1
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/1 (26 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/2
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/2 (13 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/3
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/3 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/4
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/4 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/5
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/5 (19 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/6
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/6 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/7
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/7 (38 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/8
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/8 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/9
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/9 (0 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/10
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/10 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/11
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/11 (0 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/12
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/12 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/13
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/13 (0 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/14
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/14 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/15
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/15 (5 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/16
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/16 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/17
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/17 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/18
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/18 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/19
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/19 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/20
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/20 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/21
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/21 (2 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/22
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/22 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/23
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/23 (5 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/24
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/24 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/25
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/25 (24 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/26
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/26 (1 ms)
+2: [ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/27
+2: [       OK ] GEMMTestSet/GEMMTestFloat.Reference/27 (1 ms)
+2: [----------] 28 tests from GEMMTestSet/GEMMTestFloat (439 ms total)
+2: 
+2: [----------] Global test environment tear-down
+2: [==========] 28 tests from 1 test suite ran. (439 ms total)
+2: [  PASSED  ] 28 tests.
+2/5 Test #2: Reference ........................   Passed    1.87 sec
+test 3
+    Start 3: Naive
+
+3: Test command: /content/lab3-itrd2_7b/src/NVIDIA/build/gtest/test_matmul "--gtest_filter=*Naive*"
+3: Working Directory: /content/lab3-itrd2_7b/src/NVIDIA/build/gtest
+3: Environment variables: 
+3:  OPENBLAS_NUM_THREADS=1
+3:  OMP_NUM_THREADS=1
+3:  MKL_NUM_THREADS=1
+3: Test timeout computed to be: 180
+3: Running main() from ./googletest/src/gtest_main.cc
+3: Note: Google Test filter = *Naive*
+3: [==========] Running 28 tests from 1 test suite.
+3: [----------] Global test environment set-up.
+3: [----------] 28 tests from GEMMTestSet/GEMMTestFloat
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/0
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/0 (198 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/1
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/1 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/2
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/2 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/3
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/3 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/4
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/4 (1 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/5
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/5 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/6
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/6 (1 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/7
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/7 (4 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/8
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/8 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/9
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/9 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/10
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/10 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/11
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/11 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/12
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/12 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/13
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/13 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/14
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/14 (1 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/15
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/15 (3 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/16
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/16 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/17
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/17 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/18
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/18 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/19
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/19 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/20
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/20 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/21
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/21 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/22
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/22 (1 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/23
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/23 (3 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/24
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/24 (0 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/25
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/25 (16 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/26
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/26 (1 ms)
+3: [ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/27
+3: [       OK ] GEMMTestSet/GEMMTestFloat.Naive/27 (0 ms)
+3: [----------] 28 tests from GEMMTestSet/GEMMTestFloat (250 ms total)
+3: 
+3: [----------] Global test environment tear-down
+3: [==========] 28 tests from 1 test suite ran. (250 ms total)
+3: [  PASSED  ] 28 tests.
+3/5 Test #3: Naive ............................   Passed    0.43 sec
+test 4
+    Start 4: Tiled
+
+4: Test command: /content/lab3-itrd2_7b/src/NVIDIA/build/gtest/test_matmul "--gtest_filter=*Tiled*"
+4: Working Directory: /content/lab3-itrd2_7b/src/NVIDIA/build/gtest
+4: Environment variables: 
+4:  OPENBLAS_NUM_THREADS=1
+4:  OMP_NUM_THREADS=1
+4:  MKL_NUM_THREADS=1
+4: Test timeout computed to be: 180
+4: Running main() from ./googletest/src/gtest_main.cc
+4: Note: Google Test filter = *Tiled*
+4: [==========] Running 28 tests from 1 test suite.
+4: [----------] Global test environment set-up.
+4: [----------] 28 tests from GEMMTestSet/GEMMTestFloat
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/0
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/0 (189 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/1
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/1 (0 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/2
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/2 (0 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/3
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/3 (0 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/4
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/4 (1 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/5
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/5 (0 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/6
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/6 (1 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/7
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/7 (4 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/8
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/8 (0 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/9
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/9 (1 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/10
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/10 (0 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/11
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/11 (1 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/12
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/12 (1 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/13
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/13 (0 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/14
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/14 (1 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/15
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/15 (4 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/16
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/16 (0 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/17
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/17 (1 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/18
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/18 (1 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/19
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/19 (1 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/20
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/20 (1 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/21
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/21 (0 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/22
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/22 (1 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/23
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/23 (3 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/24
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/24 (0 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/25
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/25 (16 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/26
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/26 (1 ms)
+4: [ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/27
+4: [       OK ] GEMMTestSet/GEMMTestFloat.Tiled/27 (0 ms)
+4: [----------] 28 tests from GEMMTestSet/GEMMTestFloat (243 ms total)
+4: 
+4: [----------] Global test environment tear-down
+4: [==========] 28 tests from 1 test suite ran. (243 ms total)
+4: [  PASSED  ] 28 tests.
+4/5 Test #4: Tiled ............................   Passed    0.41 sec
+test 5
+    Start 5: Registers
+
+5: Test command: /content/lab3-itrd2_7b/src/NVIDIA/build/gtest/test_matmul "--gtest_filter=*Registers*"
+5: Working Directory: /content/lab3-itrd2_7b/src/NVIDIA/build/gtest
+5: Environment variables: 
+5:  OPENBLAS_NUM_THREADS=1
+5:  OMP_NUM_THREADS=1
+5:  MKL_NUM_THREADS=1
+5: Test timeout computed to be: 180
+5: Running main() from ./googletest/src/gtest_main.cc
+5: Note: Google Test filter = *Registers*
+5: [==========] Running 28 tests from 1 test suite.
+5: [----------] Global test environment set-up.
+5: [----------] 28 tests from GEMMTestSet/GEMMTestFloat
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/0
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/0 (177 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/1
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/1 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/2
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/2 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/3
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/3 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/4
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/4 (1 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/5
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/5 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/6
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/6 (1 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/7
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/7 (4 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/8
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/8 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/9
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/9 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/10
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/10 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/11
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/11 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/12
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/12 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/13
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/13 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/14
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/14 (1 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/15
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/15 (3 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/16
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/16 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/17
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/17 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/18
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/18 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/19
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/19 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/20
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/20 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/21
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/21 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/22
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/22 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/23
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/23 (3 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/24
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/24 (0 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/25
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/25 (16 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/26
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/26 (1 ms)
+5: [ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/27
+5: [       OK ] GEMMTestSet/GEMMTestFloat.Registers/27 (1 ms)
+5: [----------] 28 tests from GEMMTestSet/GEMMTestFloat (228 ms total)
+5: 
+5: [----------] Global test environment tear-down
+5: [==========] 28 tests from 1 test suite ran. (228 ms total)
+5: [  PASSED  ] 28 tests.
+5/5 Test #5: Registers ........................   Passed    0.40 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Label Time Summary:
+Naive        =   0.43 sec*proc (1 test)
+Reference    =   1.87 sec*proc (1 test)
+Registers    =   0.40 sec*proc (1 test)
+Tiled        =   0.41 sec*proc (1 test)
+cpu          =   0.03 sec*proc (1 test)
+gpu          =   3.12 sec*proc (4 tests)
+reference    =   0.03 sec*proc (1 test)
+
+Total Test time (real) =   3.16 sec
