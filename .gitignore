@@ -1,0 +1,22 @@
+# Задания и личные материалы
+*.pdf
+
+# Локальные архивы
+/lab3/archives/
+*.zip
+
+# Промежуточные результаты
+/lab3/results/local/
+/lab3/results/analysis.md
+/lab3/results/asymmetric.csv
+/lab3/results/command.txt
+/lab3/results/configure.log
+/lab3/results/device.txt
+/lab3/results/registers.log
+/lab3/results/series.log
+/lab3/results/student.ptx
+
+# Служебные файлы
+__pycache__/
+.ipynb_checkpoints/
+.gitignore
