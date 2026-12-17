@@ -1,0 +1,7 @@
+GPU: Tesla T4
+Compute capability: 7.5
+CMake CUDA architecture: 75
+CUDA driver API: 13.0
+CUDA runtime: 13.0
+cuDNN runtime: 9.14.0
+cuDNN headers: 9.14.0

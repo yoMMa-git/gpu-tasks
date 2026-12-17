@@ -1,0 +1,15 @@
+# Локальные архивы + задание
+/lab4/assignment.pdf
+/lab4/archives/
+*.zip
+*.pdf
+
+# Диагностический запуск cuDNN
+/lab4/results/reference.csv
+
+# Сборка и временные файлы
+/lab4/build/
+/lab4/build-*/
+/lab4/cmake-build-*/
+__pycache__/
+.ipynb_checkpoints/
