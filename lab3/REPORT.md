@@ -9,7 +9,7 @@
 
 ## Оборудование и сборка
 
-Серия выполнена 16 декабря 2026 г. в Google Colab на Intel Xeon 2,00 ГГц
+Серия выполнена в Google Colab на Intel Xeon 2,00 ГГц
 и NVIDIA Tesla T4 (14 912 МиБ, compute capability 7.5). Использованы CUDA Toolkit
 13.0.88 и GNU C++ 13.3.0. Конфигурация зафиксирована в [system.txt](results/system.txt),
 а также в device.txt и configure.log из полного архива результатов.
